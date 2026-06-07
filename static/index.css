@@ -1,0 +1,96 @@
+
+.nav-list{
+    display: flex;
+}
+
+.contact-input-half{
+    --gap:24px;
+    width: calc((100% - var(--gap)) / 2);
+}
+
+/*hero區塊樣式*/
+.hero{
+    height: calc(100vh-68px);
+}
+
+/*圖片背景區塊樣式*/
+.project-banner {
+  position: relative;
+  max-width: auto;
+  margin: 0 auto;
+}
+
+.project-banner img {
+  width: 100%;
+  height: 397px;
+  object-fit: cover;
+  display: block;
+}
+
+.project-card {
+  position: absolute;
+  top: 50%;
+  left: 32px;
+  transform: translateY(-50%);
+  max-width: 386px;
+}
+
+@media (max-width: 992px){
+    /*行動裝置預設關閉*/
+    .nav-list{
+        display: none;
+    }
+
+    /*行動裝置開啟*/
+    .nav-list.active{
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 68px;
+        left: 0px;
+        background-color: var(--color-primary-50);
+        width: 100%;
+        text-align: center;
+        gap: 12px;
+        padding: 12px 0;
+    }
+
+    body.menu-open{
+        overflow: hidden;
+    }
+
+    body.menu-open .mask{
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: var(--color-dark-60a);
+    }
+
+    .service-list {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    cursor: grab;
+    user-select: none;
+    scroll-behavior: smooth;
+    }
+
+    .service-list:active {
+     cursor: grabbing;
+    }
+
+    .service-card {
+     flex: 0 0 280px;
+    }
+
+    .project-banner img {
+     height: 580px;
+    }
+
+    .project-card {
+     top: 65%;
+     left: 20px;
+     right: 20px;
+    }
+}

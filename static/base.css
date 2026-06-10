@@ -254,6 +254,10 @@ a{
     display: flex;
 }
 
+.flex-direction-column{
+    flex-direction: column;
+}
+
 .ml-auto{
     margin-left: auto;
 }
@@ -265,6 +269,11 @@ a{
 .py-4{
     padding-top: 4px;
     padding-bottom: 4px;
+}
+
+.py-8{
+    padding-top: 8px;
+    padding-bottom: 8px;
 }
 
 .py-12{
@@ -292,9 +301,22 @@ a{
     padding-bottom: 80px;
 }
 
+.py-80b{
+    padding-bottom: 80px;
+}
+
+.px-8{
+    padding-right: 8px;
+    padding-left: 8px;
+}
+
 .px-12{
     padding-right: 12px;
     padding-left: 12px;
+}
+
+.px-24r{
+    padding-right: 24px;
 }
 
 .px-24{
@@ -302,9 +324,17 @@ a{
     padding-left: 24px;
 }
 
+.px-24l{
+    padding-left: 24px;
+}
+
 .px-32{
     padding-right: 32px;
     padding-left: 32px;
+}
+
+.px-40l{
+    padding-left: 40px;
 }
 
 .px-40{
@@ -323,7 +353,11 @@ a{
 .text-48{
     font-size: 48px;
 }
- 
+
+.gap-4{
+    gap: 4px;
+}
+
 .gap-8{
     gap: 8px;
 }
@@ -334,6 +368,10 @@ a{
 
 .gap-24{
     gap: 24px;
+}
+
+.gap-64{
+    gap: 64px;
 }
 
 .mb-4{
@@ -390,6 +428,10 @@ a{
 
 .z-1{
     z-index: 1;
+}
+
+.z-1000{
+    z-index: 1000;
 }
 
 .mr-24{
@@ -453,9 +495,19 @@ a{
         font-weight: 700;
     }
 
+    .heading-mobile-smx{
+    font-size: 20px;
+    font-weight: 700;
+    }
+
     .heading-mobile-smxxxx{
         font-size: 14px;
         font-weight: 700;
+    }
+
+    .label-mobile-sm{
+    font-size: 14px;
+    font-weight: 500;         
     }
 
     .paragraph-mobile-sm{
@@ -463,12 +515,29 @@ a{
        font-weight: 500;
     }
 
+    .paragraph-mobile-smx{
+    font-size: 13px;
+    font-weight: 500;         
+    }
+
     .mb-mt-24{
         margin-top: 24px;
     }
 
+    .mb-md-0{
+        margin-bottom: 0px;
+    }
+
+    .mb-md-8{
+        margin-bottom: 8px;
+    }
+
     .mb-md-12{
         margin-bottom: 12px;
+    }
+    
+    .mb-md-24{
+        margin-bottom: 24px;
     }
 
     .mb-md-32{
@@ -479,15 +548,43 @@ a{
         margin-bottom: 12px;
     }
 
+    .px-md-0r{
+        padding-right: 0px;
+    }
+
+    .px-md-0l{
+        padding-left: 0px;
+    }
+
     .py-md-12{
         padding-top: 12px;
         padding-bottom: 12px;
+    }
+
+    .py-md-16{
+        padding-top: 16px;
+        padding-bottom: 16px;
     }
 
     .py-md-24{
         padding-top: 24px;
         padding-bottom: 24px;
     }
+
+    .py-md-40{
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .px-lr-20{
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .px-mobile-none{
+    padding-right: 0px;
+    padding-left: 0px;
+}
 
     .text-mobile-44{
     font-size: 44px;
